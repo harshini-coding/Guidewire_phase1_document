@@ -1,0 +1,17 @@
+In this busy environment and daily works it is important to take a insurance policy .At this time gig workers are mostly seen everywhere like near our surroundings. The gig workers are located across globally.
+The gig workers are mostly young generation people who works as a part time for their companies. So they need a insurance policy . They took a solution to keep insurance for gig workers too. When they are in a climate crisis in their location for example "If weather data says “extreme rainfall” . It automatically pays money when a  these type of conditions is met.
+But some of the workers are misusing them in a wrong way like they are using a fake location and getting paid off . Because of this reason honest gig workers are facing a critical situation .  There is a solution to use GPS verification.
+
+Now Our idea will be implemented using three steps:
+1. No logout option will be provided
+2. Real time weather detection
+3. Insurance claiming
+
+Why it is needed to use 3 steps:
+-> No logout option because to continuous check on the weather it is needed to stay in their account
+-> Real time weather detection should be detected along with GPS verification will control fake detections .
+-> Insurance claiming instantly without checking need to be stopped
+
+
+What is our core idea:
+Every gig worker will get the insurance when they are honest. Their honesty can be verified using GPS verification along with real time weather detection .This can be done using sensors and satellite real time information through channels. After their verification when it matches to the report of weather and gig workers information then insurance can be provided. The insurance must not be provided at instant it should be done after checking the weather conditions are same atleast for 30 minutes. Failed leads to "NO INSURANCE". If the weather is changed it needs to send message to worker to get to the work.
